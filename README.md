@@ -143,7 +143,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/07-AI,_RLHF_%26_LLM_POST--TRAINING-10B981?style=for-the-badge&labelColor=0b1220" alt="AI, RLHF, and LLM Post-Training" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,pytorch,tensorflow,sklearn,huggingface,claude,chatgpt,langchain,pydantic,numpy,pandas,anaconda&theme=dark&perline=12" alt="Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, Claude, OpenAI, LangChain, Pydantic, NumPy, pandas, Anaconda" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,sklearn,huggingface,claude,chatgpt,langchain,pydantic,numpy,pandas,anaconda&theme=dark&perline=12" alt=" PyTorch, TensorFlow, scikit-learn, Hugging Face, Claude, OpenAI, LangChain, Pydantic, NumPy, pandas, Anaconda" />
 </p>
 
 <br />
