@@ -5,7 +5,11 @@
 <br />
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="40" height="40" alt="Animated waving hand" /> Hey, I’m Joynal 
+  
+  <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif"
+       width="34"
+       alt="Animated waving hand" />
+       Hey, I’m Joynal
 </h1>
 
 <p align="center">
