@@ -5,11 +5,7 @@
 <br />
 
 <h1 align="center">
-  
-  <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif"
-       width="34"
-       alt="Animated waving hand" />
-       Hey, I’m Joynal
+  <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="34" alt="Animated waving hand" /> Hey, I’m Joynal
 </h1>
 
 <p align="center">
@@ -93,7 +89,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/01-PROGRAMMING_LANGUAGES-0284C7?style=for-the-badge&labelColor=0b1220" alt="Programming Languages" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=js,ts,py,java,c,cpp,bash,md&theme=dark&perline=8" alt="JavaScript, TypeScript, Python, Java, C, C++, Bash, Markdown" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,bash,md&theme=dark&perline=8" alt="JavaScript, TypeScript, Python, Java, C, C++, Bash, Markdown" />
 </p>
 
 <br />
@@ -102,7 +98,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/02-FRONTEND_%26_UI_STYLING-0891B2?style=for-the-badge&labelColor=0b1220" alt="Frontend and UI Styling" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,sass,tailwind,bootstrap,materialui,shadcn,react,nextjs,reactnative,redux,tanstack,vue,angular,vite&theme=dark&perline=8" alt="HTML5, CSS3, Sass, Tailwind CSS, Bootstrap, Material UI, shadcn/ui, React, Next.js, React Native, Redux, TanStack, Vue, Angular, Vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,materialui,styledcomponents,react,nextjs,redux,vue,angular,vite,webpack&theme=dark&perline=7" alt="HTML5, CSS3, Sass, Tailwind CSS, Bootstrap, Material UI, Styled Components, React, Next.js, Redux, Vue, Angular, Vite, Webpack" />
 </p>
 
 <br />
@@ -111,7 +107,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/03-BACKEND_%26_APIS-0D9488?style=for-the-badge&labelColor=0b1220" alt="Backend and APIs" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,nestjs,fastify,fastapi,flask,graphql,apollo,socketio,rabbitmq,kafka&theme=dark&perline=11" alt="Node.js, Express, NestJS, Fastify, FastAPI, Flask, GraphQL, Apollo, Socket.IO, RabbitMQ, Kafka" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask,django,graphql,apollo,rabbitmq,kafka&theme=dark&perline=10" alt="Node.js, Express, NestJS, FastAPI, Flask, Django, GraphQL, Apollo, RabbitMQ, Kafka" />
 </p>
 
 <br />
@@ -120,7 +116,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/04-DATABASES,_CACHING_%26_ORM-10B981?style=for-the-badge&labelColor=0b1220" alt="Databases, Caching, and ORM" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,mongoose,postgres,mysql,sqlite,redis,dynamodb,supabase,firebase,prisma,drizzle,sequelize&theme=dark&perline=12" alt="MongoDB, Mongoose, PostgreSQL, MySQL, SQLite, Redis, DynamoDB, Supabase, Firebase, Prisma, Drizzle ORM, Sequelize" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,redis,dynamodb,supabase,firebase,prisma,sequelize&theme=dark&perline=10" alt="MongoDB, PostgreSQL, MySQL, SQLite, Redis, DynamoDB, Supabase, Firebase, Prisma, Sequelize" />
 </p>
 
 <br />
@@ -129,7 +125,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/05-CLOUD_%26_DEVOPS-2563EB?style=for-the-badge&labelColor=0b1220" alt="Cloud and DevOps" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,docker,kubernetes,terraform,nginx,cloudflare,githubactions,git,github,linux,vercel,netlify&theme=dark&perline=13" alt="AWS, GCP, Docker, Kubernetes, Terraform, Nginx, Cloudflare, GitHub Actions, Git, GitHub, Linux, Vercel, Netlify" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,nginx,cloudflare,githubactions,git,github,linux,vercel,netlify&theme=dark&perline=13" alt="AWS, GCP, Docker, Kubernetes, Terraform, Nginx, Cloudflare, GitHub Actions, Git, GitHub, Linux, Vercel, Netlify" />
 </p>
 
 <br />
@@ -138,7 +134,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/06-TESTING,_QA_%26_DEV_TOOLS-0284C7?style=for-the-badge&labelColor=0b1220" alt="Testing, QA, and Dev Tools" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=jest,vitest,cypress,selenium,postman,sentry,prometheus,grafana,vscode,figma&theme=dark&perline=10" alt="Jest, Vitest, Cypress, Selenium, Postman, Sentry, Prometheus, Grafana, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,postman,sentry,prometheus,grafana,vscode,figma&theme=dark&perline=10" alt="Jest, Vitest, Cypress, Selenium, Postman, Sentry, Prometheus, Grafana, VS Code, Figma" />
 </p>
 
 <br />
@@ -147,7 +143,7 @@ I operate at the intersection of **production software engineering** and **front
   <img src="https://img.shields.io/badge/07-AI,_RLHF_%26_LLM_POST--TRAINING-10B981?style=for-the-badge&labelColor=0b1220" alt="AI, RLHF, and LLM Post-Training" />
 </p>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,sklearn,huggingface,claude,chatgpt,langchain,pydantic,numpy,pandas,anaconda&theme=dark&perline=12" alt=" PyTorch, TensorFlow, scikit-learn, Hugging Face, Claude, OpenAI, LangChain, Pydantic, NumPy, pandas, Anaconda" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark&perline=6" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Anaconda" />
 </p>
 
 <br />
